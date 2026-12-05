@@ -1,0 +1,187 @@
+{
+  "name": "Trend Micro Knowledge Base Article Directory",
+  "description": "Machine-readable directory of article URLs. This JSON file is not a standard XML sitemap.",
+  "total_articles": 36,
+  "articles": [
+    {
+      "title": "Login - Trend Micro Account",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/login-trend-micro-account",
+      "description": "A guide to signing in to a Trend Micro account and reviewing available account information."
+    },
+    {
+      "title": "Create Account or Sign In - Trend Micro Internet Security",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/create-account-or-sign-in-trend-micro-internet-security",
+      "description": "Learn about creating an account or signing in to manage product registration, subscriptions, and supported devices."
+    },
+    {
+      "title": "Sign In - Trend Micro Internet Security",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/sign-in-trend-micro-internet-security",
+      "description": "Information about accessing an account associated with Trend Micro Internet Security."
+    },
+    {
+      "title": "Sign in to your account - Trend Micro",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/sign-in-to-your-account-trend-micro",
+      "description": "Guidance for signing in and reviewing product registration, license information, and account assistance."
+    },
+    {
+      "title": "How to Activate Trend Micro Antivirus Protection on Your Device Using a Retail Store License Code",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-activate-trend-micro-antivirus-protection-on-your-device-using-a-retail-store-license-code",
+      "description": "Understand the general registration steps for a retail-store license and compatible device."
+    },
+    {
+      "title": "How to Install, Set Up, and Activate Trend Micro Antivirus Using a Retail Store Activation Code",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-install-set-up-and-activate-trend-micro-antivirus-using-a-retail-store-activation-code",
+      "description": "Review the installation, setup, and activation process for a retail-store purchase."
+    },
+    {
+      "title": "How to Install Trend Micro from Best Buy",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-install-trend-micro-from-best-buy",
+      "description": "Learn what to check when installing Trend Micro software purchased through Best Buy."
+    },
+    {
+      "title": "Trend Micro Internet Security - Download and install on Windows",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-internet-security-download-and-install-on-windows",
+      "description": "Information about preparing a Windows computer and installing Trend Micro Internet Security."
+    },
+    {
+      "title": "Install Trend Micro Security – Official Guide",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/install-trend-micro-security-official-guide",
+      "description": "A general guide to checking device requirements and preparing for a security software installation."
+    },
+    {
+      "title": "How Do I Install Trend Micro Antivirus on Windows: Step-by-Step Guide",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-do-i-install-trend-micro-antivirus-on-windows-step-by-step-guide",
+      "description": "Step-by-step information for installing antivirus software on a Windows computer."
+    },
+    {
+      "title": "How To Activate Trend Micro | Protection for 10 Devices",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-activate-trend-micro-protection-for-10-devices",
+      "description": "Understand subscription coverage and activation considerations for multiple devices."
+    },
+    {
+      "title": "How To Activate Trend Micro | Official Site",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-activate-trend-micro-official-site",
+      "description": "Learn about the general stages of product setup, registration, and subscription activation."
+    },
+    {
+      "title": "Activate Worry-Free Business Security Services License - Trend Micro",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/activate-worry-free-business-security-services-license-trend-micro",
+      "description": "Information for administrators reviewing business security service license registration."
+    },
+    {
+      "title": "Activating Trend Micro Products",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/activating-trend-micro-products",
+      "description": "Review common registration and activation considerations for Trend Micro products."
+    },
+    {
+      "title": "Launch the App and Activate the Product - Trend Micro Internet Security",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/launch-the-app-and-activate-the-product-trend-micro-internet-security",
+      "description": "Learn what to review when opening an installed application and confirming subscription status."
+    },
+    {
+      "title": "TrendLife Account Login- Trend Micro Internet Security",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trendlife-account-login-trend-micro-internet-security",
+      "description": "Information about account access, registered products, and subscription details."
+    },
+    {
+      "title": "How to Activate Trend Micro Subscription",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/how-to-activate-trend-micro-subscription",
+      "description": "Understand the information that may be needed to register and activate a subscription."
+    },
+    {
+      "title": "Trend Micro Activation Customer Licensing Portal",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-activation-customer-licensing-portal",
+      "description": "A guide to organizing product registration, license information, and account details."
+    },
+    {
+      "title": "Activate Trend Micro Subscription: Step-by-Step Guide",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/activate-trend-micro-subscription-step-by-step-guide",
+      "description": "Review general steps for connecting a purchase with an account and completing activation."
+    },
+    {
+      "title": "TrendMicro Activation Portal for Managing Product Keys, License Information, and Registered Devices",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trendmicro-activation-portal-for-managing-product-keys-license-information-and-registered-devices",
+      "description": "Information about keeping product keys, license records, and device details organized."
+    },
+    {
+      "title": "www.trendmicro.com/activate — Product Registration — Important Details to Prepare Before Activation",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trendmicro-activate-product-registration-important-details-to-prepare-before-activation",
+      "description": "Learn which purchase and account details may be useful before product registration."
+    },
+    {
+      "title": "Trend Micro Maximum Security Download — Product Registration — Understanding Activation and Account Requirements",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-maximum-security-download-product-registration-understanding-activation-and-account-requirements",
+      "description": "Understand download, registration, and account requirements for a security product."
+    },
+    {
+      "title": "Trend Vision One Login for Reviewing Security Operations, User Permissions, and Available Platform Features",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-vision-one-login-for-reviewing-security-operations-user-permissions-and-available-platform-features",
+      "description": "Information about workspace access, permissions, and platform features for security teams."
+    },
+    {
+      "title": "Trend Micro Security Login — Device Coverage — Reviewing Computers Connected to Your Security Account",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-security-login-device-coverage-reviewing-computers-connected-to-your-security-account",
+      "description": "Learn how to review computers and device coverage associated with a security account."
+    },
+    {
+      "title": "www.trendmicro.com/myaccount for Checking Product Registration, License Information, and Available Protection Services",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trendmicro-myaccount-for-checking-product-registration-license-information-and-available-protection-services",
+      "description": "Information about checking product registration, license details, and protection services."
+    },
+    {
+      "title": "Trend Micro Account Login and the Account Management Practices",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-account-login-and-the-account-management-practices",
+      "description": "Review account management practices for product registrations and subscription details."
+    },
+    {
+      "title": "Trend Micro Account Sign In for Customers Looking to Access Their Security Dashboard and Manage Settings",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-account-sign-in-for-customers-looking-to-access-their-security-dashboard-and-manage-settings",
+      "description": "Learn about reaching an account dashboard and reviewing available settings."
+    },
+    {
+      "title": "Trend Micro Activate and Install — Organize Your Installation and Registration Details for a Smoother Experience",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-activate-and-install-organize-your-installation-and-registration-details-for-a-smoother-experience",
+      "description": "Prepare installation files, subscription records, and registration information before setup."
+    },
+    {
+      "title": "Trend Micro Activation — Check Your Existing License Information and Organize Your Product Settings",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-activation-check-your-existing-license-information-and-organize-your-product-settings",
+      "description": "Understand how to review existing license information and product settings."
+    },
+    {
+      "title": "Trend Micro Download and Install — Installation Readiness — What to Check Before Running the Application File",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-download-and-install-installation-readiness-what-to-check-before-running-the-application-file",
+      "description": "Review installer source, operating-system compatibility, and preparation steps."
+    },
+    {
+      "title": "Trend Mico Vision One Login — Workspace Access — Important Details to Review Before Managing Activities",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-mico-vision-one-login-workspace-access-important-details-to-review-before-managing-activities",
+      "description": "Information about workspace access, permissions, and account details for platform activities."
+    },
+    {
+      "title": "Trend Micro Sign In — Manage Registered Products and Keep Important License Information Accessible",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-sign-in-manage-registered-products-and-keep-important-license-information-accessible",
+      "description": "Learn how account sign-in can help review registered products and license information."
+    },
+    {
+      "title": "Trend Micro Activate When Your Security Application Needs Registration After a Fresh Installation",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-activate-when-your-security-application-needs-registration-after-a-fresh-installation",
+      "description": "Understand why a fresh installation may require registration and how to review activation status."
+    },
+    {
+      "title": "Trend Micro my Account With a Closer Look at Product Details, Subscription Records, and Connected Devices",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-my-account-with-a-closer-look-at-product-details-subscription-records-and-connected-devices",
+      "description": "Review product details, subscription records, and connected devices in an account."
+    },
+    {
+      "title": "Trend Micro Download for Customers Managing Existing Subscriptions Across Multiple Devices",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-download-for-customers-managing-existing-subscriptions-across-multiple-devices",
+      "description": "Information about managing downloads and existing subscriptions across supported devices."
+    },
+    {
+      "title": "Trend Micro Login My Account — Security Dashboard Access — Important Details to Review After Signing In",
+      "url": "https://trendmicrolifeknowledge.zohodesk.com/portal/en/kb/articles/trend-micro-login-my-account-security-dashboard-access-important-details-to-review-after-signing-in",
+      "description": "Learn what account and subscription information may be available after signing in."
+    }
+  ]
+}
